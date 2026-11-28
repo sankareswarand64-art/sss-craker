@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Payment</title>
+
+<link rel="stylesheet" href="css/products.css">
+
+</head>
+
+<body>
+
+<header>
+
+<h1>Payment</h1>
+
+<a href="checkout.html">⬅ Back</a>
+
+</header>
+
+<div class="payment-box">
+
+<h2>Select Payment Method</h2>
+
+<label>
+<input type="radio" name="payment" value="cod" checked>
+Cash On Delivery
+</label>
+
+<label>
+<input type="radio" name="payment" value="upi">
+UPI
+</label>
+
+<label>
+<input type="radio" name="payment" value="card">
+Debit / Credit Card
+</label>
+
+<button id="place-order">
+Place Order
+</button>
+
+</div>
+
+<script src="js/payment.js"></script>
+
+</body>
+</html>
+<div class="upi-payment">
+
+    <h2>📱 Pay Using UPI</h2>
+
+    <img src="images/upi-qr.png" alt="UPI QR Code" class="upi-qr">
+
+    <p><strong>UPI ID:</strong> ssscrackers@upi</p>
+
+    <p>Scan the QR Code using Google Pay, PhonePe or Paytm.</p>
+
+    <button onclick="paymentSuccess()">
+        ✅ Payment Completed
+    </button>
+
+</div>
+<div class="order-summary">
+
+    <h2>🧾 Order Summary</h2>
+
+    <div id="summary-items"></div>
+
+    <h3>Total : ₹<span id="summary-total">0</span></h3>
+
+</div>
